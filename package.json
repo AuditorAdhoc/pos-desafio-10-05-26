@@ -1,0 +1,24 @@
+{
+  "name": "pos-desafio-10-05-26",
+  "version": "1.0.0",
+  "description": "Desafio valendo 2 pontos.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AuditorAdhoc/pos-desafio-10-05-26.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/AuditorAdhoc/pos-desafio-10-05-26/issues"
+  },
+  "homepage": "https://github.com/AuditorAdhoc/pos-desafio-10-05-26#readme",
+  "dependencies": {
+    "mocha": "^11.7.5"
+  }
+}
